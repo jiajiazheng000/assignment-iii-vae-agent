@@ -27,7 +27,7 @@
 
 ## Contact sheets
 
-![Contact sheet](../figures/flagged_mnist_images.png)
+![Contact sheet](../figures/flagged_images_contact_sheet.png)
 
 ## Limitations
 
